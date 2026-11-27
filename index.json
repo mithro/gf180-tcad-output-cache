@@ -39,6 +39,44 @@
       "primary_commit": "4b4b2f658d102cd86e06f45b472a0b2e8f66e636",
       "size": 37630672
     },
+    "4cb88198012aeac1c30ad8c752c951b2208355043fd469be1ae79efc68289083": {
+      "compressed_size": 13275298,
+      "compression": "gzip",
+      "date": "2026-11-27",
+      "ext": "msh",
+      "generator_sha256": "055faaf25cee53deac4ebb40c1ed78d25c249e0a64c0d2a8f08b1bd6597394c9",
+      "job": {
+        "device": "nfet_05v0",
+        "dim": 2,
+        "dir": "tcad/moscap2d/nfet_05v0/calibrated/w10p0_l1p00",
+        "params": "calibrated"
+      },
+      "object": "objects/sha256/4c/4cb88198012aeac1c30ad8c752c951b2208355043fd469be1ae79efc68289083.msh.gz",
+      "paths": [
+        "results/tcad/moscap2d/nfet_05v0/calibrated/w10p0_l1p00/mesh.msh"
+      ],
+      "primary_commit": "3fe3c341b90882a4b7c89b73073dce5f5f351d7b",
+      "size": 38549380
+    },
+    "5c48300c0c45098709b18a640711ea952caf6cc6044dfca09c8edcb81bbf9ec4": {
+      "compressed_size": 9837574,
+      "compression": "gzip",
+      "date": "2026-11-27",
+      "ext": "msh",
+      "generator_sha256": "055faaf25cee53deac4ebb40c1ed78d25c249e0a64c0d2a8f08b1bd6597394c9",
+      "job": {
+        "device": "nfet_05v0",
+        "dim": 2,
+        "dir": "tcad/moscap2d/nfet_05v0/calibrated/w10p0_l0p60",
+        "params": "calibrated"
+      },
+      "object": "objects/sha256/5c/5c48300c0c45098709b18a640711ea952caf6cc6044dfca09c8edcb81bbf9ec4.msh.gz",
+      "paths": [
+        "results/tcad/moscap2d/nfet_05v0/calibrated/w10p0_l0p60/mesh.msh"
+      ],
+      "primary_commit": "3fe3c341b90882a4b7c89b73073dce5f5f351d7b",
+      "size": 28490543
+    },
     "62e0517082a305a41148406bd01faef34b1fc0687360a8b8cd37355a26bab5cc": {
       "compressed_size": 12916378,
       "compression": "gzip",
@@ -57,6 +95,44 @@
       ],
       "primary_commit": "4707ffd36694aa275f1bcfc5f8fe56b4e93f1be6",
       "size": 37467765
+    },
+    "6640b852537941ccd62766837ce1418b56b47c8a317e9197d9b0ba934686696e": {
+      "compressed_size": 22051220,
+      "compression": "gzip",
+      "date": "2026-11-27",
+      "ext": "msh",
+      "generator_sha256": "055faaf25cee53deac4ebb40c1ed78d25c249e0a64c0d2a8f08b1bd6597394c9",
+      "job": {
+        "device": "nfet_05v0",
+        "dim": 2,
+        "dir": "tcad/moscap2d/nfet_05v0/calibrated/w10p0_l2p00",
+        "params": "calibrated"
+      },
+      "object": "objects/sha256/66/6640b852537941ccd62766837ce1418b56b47c8a317e9197d9b0ba934686696e.msh.gz",
+      "paths": [
+        "results/tcad/moscap2d/nfet_05v0/calibrated/w10p0_l2p00/mesh.msh"
+      ],
+      "primary_commit": "3fe3c341b90882a4b7c89b73073dce5f5f351d7b",
+      "size": 63655346
+    },
+    "76b2ad5cf966bedc1e555361428caecde5499a7cae55f36c5fc5e5f37becaf55": {
+      "compressed_size": 9151918,
+      "compression": "gzip",
+      "date": "2026-11-27",
+      "ext": "msh",
+      "generator_sha256": "055faaf25cee53deac4ebb40c1ed78d25c249e0a64c0d2a8f08b1bd6597394c9",
+      "job": {
+        "device": "pfet_05v0",
+        "dim": 2,
+        "dir": "tcad/moscap2d/pfet_05v0/calibrated/w10p0_l0p50",
+        "params": "calibrated"
+      },
+      "object": "objects/sha256/76/76b2ad5cf966bedc1e555361428caecde5499a7cae55f36c5fc5e5f37becaf55.msh.gz",
+      "paths": [
+        "results/tcad/moscap2d/pfet_05v0/calibrated/w10p0_l0p50/mesh.msh"
+      ],
+      "primary_commit": "3fe3c341b90882a4b7c89b73073dce5f5f351d7b",
+      "size": 26502328
     },
     "8dad0ca787dc3d805661e6262725bb833ba33edf1b46bf7b4a3ce69afbc2ea64": {
       "compressed_size": 9507772,
@@ -96,6 +172,65 @@
       "primary_commit": "1470be2c093ae372e6f37890ec2c0ac2f122c5c2",
       "size": 62858567
     },
+    "9f9e1d80cd42c2ea1935ad653ea58fb53d07a093961643f469301163bd95ae57": {
+      "compressed_size": 10865498,
+      "compression": "gzip",
+      "date": "2026-11-27",
+      "ext": "msh",
+      "generator_sha256": "055faaf25cee53deac4ebb40c1ed78d25c249e0a64c0d2a8f08b1bd6597394c9",
+      "job": {
+        "device": "pfet_05v0",
+        "dim": 2,
+        "dir": "tcad/moscap2d/pfet_05v0/calibrated/w10p0_l0p70",
+        "params": "calibrated"
+      },
+      "object": "objects/sha256/9f/9f9e1d80cd42c2ea1935ad653ea58fb53d07a093961643f469301163bd95ae57.msh.gz",
+      "paths": [
+        "results/tcad/moscap2d/pfet_05v0/calibrated/w10p0_l0p70/mesh.msh",
+        "results/tcad/moscap2d/pfet_05v0/calibrated/w1p6_l0p70/mesh.msh"
+      ],
+      "primary_commit": "3fe3c341b90882a4b7c89b73073dce5f5f351d7b",
+      "size": 31508471
+    },
+    "b0de43bb1ba8fe2aba5bcf412180b6884d7b3b2402bac97fd0d4472f3f2aff1b": {
+      "compressed_size": 22174892,
+      "compression": "gzip",
+      "date": "2026-11-27",
+      "ext": "msh",
+      "generator_sha256": "055faaf25cee53deac4ebb40c1ed78d25c249e0a64c0d2a8f08b1bd6597394c9",
+      "job": {
+        "device": "pfet_05v0",
+        "dim": 2,
+        "dir": "tcad/moscap2d/pfet_05v0/calibrated/w10p0_l2p00",
+        "params": "calibrated"
+      },
+      "object": "objects/sha256/b0/b0de43bb1ba8fe2aba5bcf412180b6884d7b3b2402bac97fd0d4472f3f2aff1b.msh.gz",
+      "paths": [
+        "results/tcad/moscap2d/pfet_05v0/calibrated/w10p0_l2p00/mesh.msh"
+      ],
+      "primary_commit": "3fe3c341b90882a4b7c89b73073dce5f5f351d7b",
+      "size": 63963869
+    },
+    "c0fb3696cf9c729a6488468369d538d640ae004d921727d0f80da9437999f9ad": {
+      "compressed_size": 10698380,
+      "compression": "gzip",
+      "date": "2026-11-27",
+      "ext": "msh",
+      "generator_sha256": "055faaf25cee53deac4ebb40c1ed78d25c249e0a64c0d2a8f08b1bd6597394c9",
+      "job": {
+        "device": "nfet_05v0",
+        "dim": 2,
+        "dir": "tcad/moscap2d/nfet_05v0/calibrated/w10p0_l0p70",
+        "params": "calibrated"
+      },
+      "object": "objects/sha256/c0/c0fb3696cf9c729a6488468369d538d640ae004d921727d0f80da9437999f9ad.msh.gz",
+      "paths": [
+        "results/tcad/moscap2d/nfet_05v0/calibrated/w10p0_l0p70/mesh.msh",
+        "results/tcad/moscap2d/nfet_05v0/calibrated/w1p6_l0p70/mesh.msh"
+      ],
+      "primary_commit": "3fe3c341b90882a4b7c89b73073dce5f5f351d7b",
+      "size": 31063712
+    },
     "c3d2585f18a283883dc325b4c8039e13a5f83f5ff694d2bb931f885cbc66ae51": {
       "compressed_size": 10333948,
       "compression": "gzip",
@@ -115,6 +250,25 @@
       ],
       "primary_commit": "13ba92197131e972c93f6d1abe7cf83dfb9a94dc",
       "size": 29932643
+    },
+    "caf4e364396f4eb2b7ef8adf892bd36c7f6c978b70813afaa8031526f6b15c34": {
+      "compressed_size": 13445667,
+      "compression": "gzip",
+      "date": "2026-11-27",
+      "ext": "msh",
+      "generator_sha256": "055faaf25cee53deac4ebb40c1ed78d25c249e0a64c0d2a8f08b1bd6597394c9",
+      "job": {
+        "device": "pfet_05v0",
+        "dim": 2,
+        "dir": "tcad/moscap2d/pfet_05v0/calibrated/w10p0_l1p00",
+        "params": "calibrated"
+      },
+      "object": "objects/sha256/ca/caf4e364396f4eb2b7ef8adf892bd36c7f6c978b70813afaa8031526f6b15c34.msh.gz",
+      "paths": [
+        "results/tcad/moscap2d/pfet_05v0/calibrated/w10p0_l1p00/mesh.msh"
+      ],
+      "primary_commit": "3fe3c341b90882a4b7c89b73073dce5f5f351d7b",
+      "size": 38997824
     },
     "e0437cde0b288e4a5eeeb52ba9ae52db3fd816027200a032f43da53a89129a32": {
       "compressed_size": 10360091,
